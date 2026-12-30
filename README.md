@@ -4,7 +4,6 @@ DevOps and Full-Stack Developer with a focus on Python, JavaScript, and Ansible.
 
 latest project: an Automatic Number Plate Recognition (ANPR) system as a service.
 
-https://microanpr.com
 
 <!---
 micrometre/micrometre is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
